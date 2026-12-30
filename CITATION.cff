@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "spectral-arithmetic: worked Lean 4 files on Salem numbers, harmonic Maass forms, finite-dimensional entropy and exponential-algebraic closedness"
 type: software
 version: 0.1.0
+date-released: 2026-12-30
 license: Apache-2.0
 repository-code: "https://github.com/LocalField/spectral-arithmetic"
 authors:
