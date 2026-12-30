@@ -1,5 +1,7 @@
 # spectral-arithmetic
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25782171.svg)](https://doi.org/10.5281/zenodo.25782171)
+
 Worked Lean 4 files on top of Mathlib. The main topics are Salem numbers and Lehmer's polynomial, harmonic Maass forms,
 entropy and thermal states in finite dimension, and exponential-algebraic closedness.
 
@@ -107,3 +109,6 @@ Nine files are also part of [ccm-spectral-prover](https://github.com/LocalField/
 ## Provenance and license
 
 [PROVENANCE.md](PROVENANCE.md) says how the files were made. The license is Apache-2.0.
+
+To cite it: [CITATION.cff](CITATION.cff), DOI [10.5281/zenodo.25782171](https://doi.org/10.5281/zenodo.25782171) (all versions) or
+[10.5281/zenodo.25782172](https://doi.org/10.5281/zenodo.25782172) (v0.1.0).
