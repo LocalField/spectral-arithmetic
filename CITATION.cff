@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "spectral-arithmetic: worked Lean 4 files on Salem numbers, harmonic Maass forms, finite-dimensional entropy and exponential-algebraic closedness"
+type: software
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/LocalField/spectral-arithmetic"
+authors:
+  - given-names: Brody
+    email: Brody01728@gmail.com
+    orcid: "https://orcid.org/0009-0007-8604-5996"
+keywords:
+  - Salem numbers
+  - Mahler measure
+  - harmonic Maass forms
+  - quantum relative entropy
+  - exponential-algebraic closedness
+  - Lean 4
+  - Mathlib
+  - formal verification
